@@ -1,0 +1,180 @@
+
+/* General */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #061a14;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+header {
+    background-color: #0a211a;
+    padding: 18px 7%;
+    border-bottom: 1px solid #183d2e;
+}
+
+#navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#logo {
+    font-size: 28px;
+    color: white;
+}
+
+#logo span {
+    color: #20e890;
+}
+
+#nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+#nav-links a {
+    color: #d5e5dc;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+#nav-links a:hover {
+    color: #20e890;
+}
+
+/* Page Heading */
+#page-heading {
+    text-align: center;
+    padding: 45px 20px 25px;
+}
+
+#page-heading h1 {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+#page-heading p {
+    color: #a8bdb1;
+    font-size: 16px;
+}
+
+/* Form Section */
+#form-section {
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+#projectForm {
+    width: 100%;
+    max-width: 650px;
+    background-color: #0a211a;
+    border: 1px solid #183d2e;
+    border-radius: 12px;
+    padding: 30px;
+}
+
+#projectForm h2 {
+    color: #20e890;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Form Labels */
+#projectForm label {
+    display: block;
+    margin-top: 18px;
+    margin-bottom: 8px;
+    color: #d5e5dc;
+    font-size: 15px;
+}
+
+/* Inputs */
+#projectForm input,
+#projectForm textarea,
+#projectForm select {
+    width: 100%;
+    padding: 13px;
+    background-color: #061a14;
+    border: 1px solid #28543f;
+    border-radius: 7px;
+    color: white;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+}
+
+#projectForm textarea {
+    resize: vertical;
+}
+
+#projectForm input:focus,
+#projectForm textarea:focus,
+#projectForm select:focus {
+    outline: none;
+    border-color: #20e890;
+}
+
+/* Submit Button */
+#submit-button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    background-color: #20e890;
+    color: #061a14;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#submit-button:hover {
+    background-color: #15c978;
+}
+
+/* Message */
+#message {
+    text-align: center;
+    margin-top: 15px;
+    color: #20e890;
+}
+
+/* Footer */
+#footer {
+    text-align: center;
+    padding: 25px;
+    margin-top: 35px;
+    background-color: #0a211a;
+    color: #a8bdb1;
+}
+
+/* Mobile Responsive */
+@media (max-width: 700px) {
+
+    #navbar {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    #nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    #page-heading h1 {
+        font-size: 28px;
+    }
+
+    #projectForm {
+        padding: 20px;
+    }
+}

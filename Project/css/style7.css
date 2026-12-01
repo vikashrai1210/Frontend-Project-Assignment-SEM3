@@ -1,0 +1,268 @@
+
+/* General */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #061a14;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+header {
+    background-color: #0a211a;
+    padding: 18px 7%;
+    border-bottom: 1px solid #183d2e;
+}
+
+#navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#logo {
+    font-size: 28px;
+    color: white;
+}
+
+#logo span {
+    color: #20e890;
+}
+
+#nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+#nav-links a {
+    color: #d5e5dc;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+#nav-links a:hover {
+    color: #20e890;
+}
+
+/* Page Heading */
+#page-heading {
+    text-align: center;
+    padding: 55px 20px 25px;
+}
+
+#page-heading h1 {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+#page-heading p {
+    color: #a8bdb1;
+    font-size: 16px;
+}
+
+/* Search */
+#search-section {
+    text-align: center;
+    padding: 15px;
+}
+
+#searchInput {
+    width: 55%;
+    max-width: 600px;
+    padding: 15px;
+    background-color: #0a211a;
+    border: 1px solid #28543f;
+    border-radius: 8px;
+    color: white;
+    font-size: 15px;
+}
+
+/* Category Buttons */
+#categories {
+    text-align: center;
+    padding: 15px 15px 35px;
+}
+
+.category-btn {
+    padding: 11px 18px;
+    margin: 5px;
+    background-color: #0a211a;
+    color: white;
+    border: 1px solid #28543f;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.category-btn:hover {
+    background-color: #20e890;
+    color: #061a14;
+}
+
+/* Members Section */
+#members-section {
+    padding: 25px 7%;
+}
+
+#members-section h2,
+#discussion-section h2 {
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+/* Member Cards */
+#member-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.member-card {
+    width: 31%;
+    background-color: #0a211a;
+    border: 1px solid #183d2e;
+    border-radius: 12px;
+    padding: 23px;
+    text-align: center;
+}
+
+.member-avatar {
+    width: 65px;
+    height: 65px;
+    background-color: #143a2a;
+    color: #20e890;
+    border: 1px solid #20e890;
+    border-radius: 50%;
+    margin: 0 auto 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.member-card h3 {
+    color: #20e890;
+    margin-bottom: 8px;
+}
+
+.member-card p {
+    color: #b8c9bf;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+.member-role {
+    font-size: 14px;
+}
+
+/* Member Skills */
+.member-skills {
+    margin: 15px 0;
+}
+
+.member-skills span {
+    display: inline-block;
+    background-color: #143a2a;
+    color: #20e890;
+    padding: 6px 9px;
+    border-radius: 5px;
+    font-size: 12px;
+    margin: 3px;
+}
+
+/* Connect Button */
+.connect-btn {
+    background-color: #20e890;
+    color: #061a14;
+    padding: 10px 22px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.connect-btn:hover {
+    background-color: #15c978;
+}
+
+/* No Results */
+#noResults {
+    display: none;
+    text-align: center;
+    color: #20e890;
+    padding: 25px;
+}
+
+/* Discussions */
+#discussion-section {
+    padding: 35px 7%;
+}
+
+.discussion-card {
+    background-color: #0a211a;
+    border: 1px solid #183d2e;
+    border-radius: 10px;
+    padding: 22px;
+    margin-bottom: 15px;
+}
+
+.discussion-card h3 {
+    color: #20e890;
+    margin-bottom: 10px;
+}
+
+.discussion-card p {
+    color: #b8c9bf;
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+.discussion-card span {
+    color: #829b8d;
+    font-size: 13px;
+}
+
+/* Footer */
+#footer {
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+    background-color: #0a211a;
+    color: #a8bdb1;
+}
+
+/* Mobile Responsive */
+@media (max-width: 700px) {
+
+    #navbar {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    #nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    #page-heading h1 {
+        font-size: 28px;
+    }
+
+    #searchInput {
+        width: 95%;
+    }
+
+    #member-list {
+        flex-direction: column;
+    }
+
+    .member-card {
+        width: 100%;
+    }
+}

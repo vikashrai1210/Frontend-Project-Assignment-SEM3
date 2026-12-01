@@ -1,0 +1,292 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #061a14;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* Navigation */
+#navbar {
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 55px;
+    border-bottom: 1px solid #18382d;
+    background-color: #061a14;
+}
+
+#logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+#logo-box {
+    background-color: #20e890;
+    color: #061a14;
+    padding: 8px 11px;
+    border-radius: 8px;
+}
+
+#nav-links {
+    display: flex;
+    gap: 35px;
+}
+
+#nav-links a {
+    color: #b9c9c2;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+#nav-links a:hover {
+    color: #20e890;
+}
+
+#profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#profile-icon {
+    background-color: #164c39;
+    color: #20e890;
+    padding: 9px 12px;
+    border-radius: 50%;
+}
+
+
+/* Hero */
+#hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 75px 90px;
+    background-color: #082219;
+}
+
+#hero-text {
+    width: 55%;
+}
+
+#welcome {
+    color: #20e890;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+#hero h1 {
+    font-size: 58px;
+    line-height: 1.05;
+    margin-bottom: 20px;
+}
+
+#hero h1 span {
+    color: #20e890;
+}
+
+#hero-description {
+    color: #a9b9b2;
+    font-size: 17px;
+    line-height: 1.6;
+    max-width: 600px;
+    margin-bottom: 30px;
+}
+
+#hero-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+#green-button,
+#dark-button,
+#join-button {
+    padding: 13px 22px;
+    border-radius: 7px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+#green-button {
+    background-color: #20e890;
+    color: #061a14;
+    border: none;
+    font-weight: bold;
+}
+
+#dark-button {
+    background-color: #0d2d22;
+    color: white;
+    border: 1px solid #315c4b;
+}
+
+
+/* Trending Card */
+#hero-card {
+    width: 330px;
+    padding: 30px;
+    background-color: #0a211a;
+    border: 1px solid #315c4b;
+    border-radius: 14px;
+}
+
+#hero-card p:first-child {
+    color: #20e890;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+#hero-card h2 {
+    margin: 18px 0 12px;
+    font-size: 24px;
+}
+
+#hero-card p {
+    color: #a9b9b2;
+    line-height: 1.5;
+}
+
+#challenge-info {
+    display: flex;
+    justify-content: space-between;
+    margin: 25px 0;
+    color: #d4e0db;
+    font-size: 13px;
+}
+
+#join-button {
+    width: 100%;
+    background-color: #164c39;
+    color: #20e890;
+    border: 1px solid #20e890;
+}
+
+
+/* Sections */
+#hackathon-section,
+#project-section {
+    padding: 55px 90px;
+}
+
+#section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 25px;
+}
+
+#section-heading p {
+    color: #20e890;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+#section-heading h2 {
+    font-size: 28px;
+    margin-top: 7px;
+}
+
+#section-heading a {
+    color: #20e890;
+    text-decoration: none;
+}
+
+
+/* Hackathon Cards */
+
+#hackathon-cards,
+#project-cards {
+    display: flex;
+    gap: 20px;
+}
+
+#hackathon-card,
+#project-card {
+    flex: 1;
+    background-color: #0a211a;
+    border: 1px solid #244a3b;
+    border-radius: 12px;
+    padding: 25px;
+}
+
+#hackathon-card:hover,
+#project-card:hover {
+    border-color: #20e890;
+}
+
+#card-top {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+#card-top span {
+    color: #20e890;
+    background-color: #12382a;
+    padding: 6px 9px;
+    border-radius: 5px;
+    font-size: 11px;
+}
+
+#hackathon-card h3,
+#project-card h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+#hackathon-card p,
+#project-card p {
+    color: #a9b9b2;
+    line-height: 1.5;
+    font-size: 14px;
+}
+
+#card-bottom {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+    color: #d4e0db;
+    font-size: 13px;
+}
+
+
+/* Projects */
+
+#project-section {
+    background-color: #071d16;
+}
+
+#project-icon {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+#project-card span {
+    display: block;
+    margin-top: 20px;
+    color: #20e890;
+    font-size: 13px;
+}
+
+
+/* Footer */
+
+#footer {
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid #18382d;
+    color: #71837b;
+    font-size: 13px;
+}
