@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HackHub - Sign Up</title>
+
+    <link rel="stylesheet" href="style1.css">
+</head>
+
+<body>
+
+    <!-- Top Logo -->
+    <div id="topLogo">
+        <span id="logoIcon">&lt;H&gt;</span>
+        <span id="logoText">Hack<span>Hub</span></span>
+    </div>
+
+    <!-- Top Right Login -->
+    <div id="topLogin">
+        <span>Already have an account?</span>
+        <a href="index.html" id="loginButton">Login</a>
+    </div>
+
+    <!-- Main Section -->
+    <div id="mainSection">
+
+        <!-- Left Side -->
+        <div id="leftSection">
+
+            <div id="welcomeText">
+                WELCOME TO
+            </div>
+
+            <div id="bigLogo">
+                <span id="bigLogoIcon">&lt;H&gt;</span>
+                <span id="bigLogoText">Hack<span>Hub</span></span>
+            </div>
+
+            <div id="tagline">
+                BUILD
+                <span>•</span>
+                COLLABORATE
+                <span>•</span>
+                GROW
+            </div>
+
+            <div id="line"></div>
+
+            <h1>
+                Turn Your Ideas Into
+                <br>
+                <span>Real Projects</span>
+            </h1>
+
+            <p id="description">
+                Join a community of developers, designers and
+                innovators. Discover hackathons, work on exciting
+                projects and turn your ideas into real impact.
+            </p>
+
+            <!-- Features -->
+            <div id="features">
+
+                <div id="feature1">
+                    <div id="featureIcon1">🚀</div>
+                    <h3>Hackathons</h3>
+                    <p>Join exciting events<br>and win rewards.</p>
+                </div>
+
+                <div id="feature2">
+                    <div id="featureIcon2">♧</div>
+                    <h3>Community</h3>
+                    <p>Connect with like-minded<br>creators.</p>
+                </div>
+
+                <div id="feature3">
+                    <div id="featureIcon3">&lt;/&gt;</div>
+                    <h3>Projects</h3>
+                    <p>Build, showcase<br>and grow.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Right Signup Box -->
+        <div id="signupBox">
+
+            <h2>
+                Create <span>Account</span>
+            </h2>
+
+            <p id="signupSubtitle">
+                Start your journey with HackHub today.
+            </p>
+
+            <!-- Full Name -->
+            <label for="name">Full Name</label>
+
+            <div id="inputBox">
+                <span id="inputIcon">♙</span>
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Enter your full name"
+                >
+            </div>
+
+            <!-- Email -->
+            <label for="email">Email Address</label>
+
+            <div id="inputBox2">
+                <span id="inputIcon2">✉</span>
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter your email"
+                >
+            </div>
+
+            <!-- Password -->
+            <label for="password">Password</label>
+
+            <div id="inputBox3">
+                <span id="inputIcon3">🔒</span>
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter your password"
+                >
+            </div>
+
+            <!-- Confirm Password -->
+            <label for="confirmPassword">Confirm Password</label>
+
+            <div id="inputBox4">
+                <span id="inputIcon4">🔒</span>
+                <input
+                    type="password"
+                    id="confirmPassword"
+                    placeholder="Confirm your password"
+                >
+            </div>
+
+            <!-- Create Account Button -->
+            <button id="createButton">
+                Create Account
+                <span>→</span>
+            </button>
+
+            <!-- OR -->
+            <div id="orSection">
+                <span></span>
+                <p>OR</p>
+                <span></span>
+            </div>
+
+            <!-- Social Buttons -->
+            <div id="socialButtons">
+
+                <button id="githubButton">
+                    ● Continue with GitHub
+                </button>
+
+                <button id="googleButton">
+                    G Continue with Google
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Signup JavaScript -->
+    <script>
+
+        document.getElementById("createButton").addEventListener("click", function() {
+
+            var name = document.getElementById("name").value.trim();
+            var email = document.getElementById("email").value.trim();
+            var password = document.getElementById("password").value;
+            var confirmPassword = document.getElementById("confirmPassword").value;
+
+            if (name === "" || email === "" || password === "" || confirmPassword === "") {
+                alert("Please fill all the fields.");
+            }
+            else if (!document.getElementById("email").checkValidity()) {
+                alert("Please enter a valid email address.");
+            }
+            else if (password !== confirmPassword) {
+                alert("Passwords do not match!");
+            }
+            else {
+                alert("Account Created Successfully!");
+                window.location.href = "home.html";
+            }
+
+        });
+
+    </script>
+
+</body>
+</html>

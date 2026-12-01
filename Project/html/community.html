@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HackHub - Community</title>
+    <link rel="stylesheet" href="style7.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav id="navbar">
+            <h2 id="logo">Hack<span>Hub</span></h2>
+
+            <div id="nav-links">
+                <a href="home.html">Home</a>
+                <a href="hackathons.html">Hackathons</a>
+                <a href="projects.html">Projects</a>
+                <a href="community.html">Community</a>
+                <a href="profile.html">Profile</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Heading -->
+    <section id="page-heading">
+        <h1>Welcome to Our Community</h1>
+        <p>Connect with developers, share ideas and build amazing things together.</p>
+    </section>
+
+    <!-- Search -->
+    <section id="search-section">
+        <input type="text" id="searchInput" placeholder="Search members by name or skill...">
+    </section>
+
+    <!-- Categories -->
+    <section id="categories">
+        <button class="category-btn" onclick="filterMembers('all')">All Members</button>
+        <button class="category-btn" onclick="filterMembers('Web')">Web Developers</button>
+        <button class="category-btn" onclick="filterMembers('Java')">Java Developers</button>
+        <button class="category-btn" onclick="filterMembers('Python')">Python Developers</button>
+        <button class="category-btn" onclick="filterMembers('AI')">AI Developers</button>
+    </section>
+
+    <!-- Community Members -->
+    <section id="members-section">
+
+        <h2>Community Members</h2>
+
+        <div id="member-list">
+
+            <!-- Member 1 -->
+            <div class="member-card" data-category="Web">
+                <div class="member-avatar">RS</div>
+                <h3>Rahul Sharma</h3>
+                <p class="member-role">Frontend Developer</p>
+                <p>Interested in creating modern websites and user interfaces.</p>
+
+                <div class="member-skills">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+
+                <button class="connect-btn" onclick="connectMember(this)">Connect</button>
+            </div>
+
+            <!-- Member 2 -->
+            <div class="member-card" data-category="Java">
+                <div class="member-avatar">AV</div>
+                <h3>Aman Verma</h3>
+                <p class="member-role">Java Developer</p>
+                <p>Passionate about Java programming and problem solving.</p>
+
+                <div class="member-skills">
+                    <span>Java</span>
+                    <span>OOP</span>
+                    <span>DSA</span>
+                </div>
+
+                <button class="connect-btn" onclick="connectMember(this)">Connect</button>
+            </div>
+
+            <!-- Member 3 -->
+            <div class="member-card" data-category="Python">
+                <div class="member-avatar">PS</div>
+                <h3>Priya Singh</h3>
+                <p class="member-role">Python Developer</p>
+                <p>Exploring Python programming and software development.</p>
+
+                <div class="member-skills">
+                    <span>Python</span>
+                    <span>Django</span>
+                    <span>SQL</span>
+                </div>
+
+                <button class="connect-btn" onclick="connectMember(this)">Connect</button>
+            </div>
+
+            <!-- Member 4 -->
+            <div class="member-card" data-category="AI">
+                <div class="member-avatar">RK</div>
+                <h3>Rohan Kumar</h3>
+                <p class="member-role">AI Developer</p>
+                <p>Interested in artificial intelligence and machine learning.</p>
+
+                <div class="member-skills">
+                    <span>Python</span>
+                    <span>AI</span>
+                    <span>ML</span>
+                </div>
+
+                <button class="connect-btn" onclick="connectMember(this)">Connect</button>
+            </div>
+
+            <!-- Member 5 -->
+            <div class="member-card" data-category="Web">
+                <div class="member-avatar">NG</div>
+                <h3>Neha Gupta</h3>
+                <p class="member-role">Web Developer</p>
+                <p>Building responsive websites and learning frontend development.</p>
+
+                <div class="member-skills">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+
+                <button class="connect-btn" onclick="connectMember(this)">Connect</button>
+            </div>
+
+            <!-- Member 6 -->
+            <div class="member-card" data-category="Java">
+                <div class="member-avatar">AM</div>
+                <h3>Arjun Mehta</h3>
+                <p class="member-role">Software Developer</p>
+                <p>Learning Java, data structures and software engineering.</p>
+
+                <div class="member-skills">
+                    <span>Java</span>
+                    <span>DSA</span>
+                    <span>SQL</span>
+                </div>
+
+                <button class="connect-btn" onclick="connectMember(this)">Connect</button>
+            </div>
+
+        </div>
+
+        <p id="noResults">No members found!</p>
+
+    </section>
+
+    <!-- Discussions -->
+    <section id="discussion-section">
+
+        <h2>Community Discussions</h2>
+
+        <div class="discussion-card">
+            <h3>How to prepare for your first hackathon?</h3>
+            <p>Share your preparation tips, ideas and experiences with other developers.</p>
+            <span>Posted by Rahul Sharma</span>
+        </div>
+
+        <div class="discussion-card">
+            <h3>Best programming language for beginners?</h3>
+            <p>Let's discuss which programming language is best for starting development.</p>
+            <span>Posted by Aman Verma</span>
+        </div>
+
+        <div class="discussion-card">
+            <h3>Looking for project team members</h3>
+            <p>Connect with developers and find teammates for your next project.</p>
+            <span>Posted by Priya Singh</span>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <p>© 2026 HackHub. All Rights Reserved.</p>
+    </footer>
+
+    <script src="community.js"></script>
+
+</body>
+</html>

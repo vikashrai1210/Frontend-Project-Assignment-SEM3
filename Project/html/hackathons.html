@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HackHub - Hackathons</title>
+    <link rel="stylesheet" href="style5.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav id="navbar">
+            <h2 id="logo">Hack<span>Hub</span></h2>
+
+            <div id="nav-links">
+                <a href="home.html">Home</a>
+                <a href="hackathons.html">Hackathons</a>
+                <a href="projects.html">Projects</a>
+                <a href="community.html">Community</a>
+                <a href="profile.html">Profile</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Heading -->
+    <section id="page-heading">
+        <h1>Explore Hackathons</h1>
+        <p>Discover exciting hackathons and showcase your skills.</p>
+    </section>
+
+    <!-- Search -->
+    <section id="search-section">
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search hackathons..."
+        >
+    </section>
+
+    <!-- Category Buttons -->
+    <section id="categories">
+        <button class="category-btn" onclick="filterCategory('all')">All</button>
+        <button class="category-btn" onclick="filterCategory('AI')">AI</button>
+        <button class="category-btn" onclick="filterCategory('Web')">Web Development</button>
+        <button class="category-btn" onclick="filterCategory('Cyber')">Cybersecurity</button>
+        <button class="category-btn" onclick="filterCategory('Green')">Green Tech</button>
+    </section>
+
+    <!-- Featured Hackathon -->
+    <section id="featured-section">
+        <h2>Featured Hackathon</h2>
+
+        <div class="hackathon-card" data-category="AI">
+            <h3>AI Innovation Challenge 2026</h3>
+            <p>Build innovative solutions using Artificial Intelligence.</p>
+            <p><strong>Category:</strong> AI</p>
+            <p><strong>Prize Pool:</strong> ₹50,000</p>
+            <p><strong>Mode:</strong> Online</p>
+            <a href="hackathon-details.html">View Details</a>
+        </div>
+    </section>
+
+    <!-- Upcoming Hackathons -->
+    <section id="hackathons-section">
+        <h2>Upcoming Hackathons</h2>
+
+        <div id="hackathon-list">
+
+            <div class="hackathon-card" data-category="Web">
+                <h3>Future Web Challenge</h3>
+                <p>Create modern and useful web applications.</p>
+                <p><strong>Category:</strong> Web Development</p>
+                <p><strong>Prize Pool:</strong> ₹30,000</p>
+                <p><strong>Mode:</strong> Online</p>
+                <a href="hackathon-details.html">View Details</a>
+            </div>
+
+            <div class="hackathon-card" data-category="Cyber">
+                <h3>Cyber Shield Hackathon</h3>
+                <p>Develop solutions for real-world cybersecurity problems.</p>
+                <p><strong>Category:</strong> Cybersecurity</p>
+                <p><strong>Prize Pool:</strong> ₹40,000</p>
+                <p><strong>Mode:</strong> Offline</p>
+                <a href="hackathon-details.html">View Details</a>
+            </div>
+
+            <div class="hackathon-card" data-category="Green">
+                <h3>Green Tech Hackathon</h3>
+                <p>Build technology for a cleaner and greener future.</p>
+                <p><strong>Category:</strong> Green Tech</p>
+                <p><strong>Prize Pool:</strong> ₹25,000</p>
+                <p><strong>Mode:</strong> Online</p>
+                <a href="hackathon-details.html">View Details</a>
+            </div>
+
+        </div>
+
+        <p id="noResults">No hackathons found!</p>
+
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <p>© 2026 HackHub. All Rights Reserved.</p>
+    </footer>
+
+    <script src="hackathons.js"></script>
+
+</body>
+</html>

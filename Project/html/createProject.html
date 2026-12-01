@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HackHub - Create Project</title>
+    <link rel="stylesheet" href="style8.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav id="navbar">
+            <h2 id="logo">Hack<span>Hub</span></h2>
+
+            <div id="nav-links">
+                <a href="home.html">Home</a>
+                <a href="hackathons.html">Hackathons</a>
+                <a href="projects.html">Projects</a>
+                <a href="community.html">Community</a>
+                <a href="profile.html">Profile</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Heading -->
+    <section id="page-heading">
+        <h1>Share Your Project</h1>
+        <p>Show your creativity and share your work with the HackHub community.</p>
+    </section>
+
+    <!-- Project Form -->
+    <section id="form-section">
+
+        <form id="projectForm">
+
+            <h2>Create New Project</h2>
+
+            <label for="projectName">Project Name</label>
+            <input type="text" id="projectName"
+                   placeholder="Enter project name" required>
+
+            <label for="projectDescription">Project Description</label>
+            <textarea id="projectDescription"
+                      placeholder="Describe your project"
+                      rows="4" required></textarea>
+
+            <label for="projectCategory">Project Category</label>
+            <select id="projectCategory" required>
+                <option value="">Select Category</option>
+                <option value="Web">Web Development</option>
+                <option value="AI">Artificial Intelligence</option>
+                <option value="IoT">IoT</option>
+                <option value="App">App Development</option>
+            </select>
+
+            <label for="projectTechnology">Technologies Used</label>
+            <input type="text" id="projectTechnology"
+                   placeholder="Example: HTML, CSS, JavaScript" required>
+
+            <label for="githubLink">GitHub Repository Link</label>
+            <input type="url" id="githubLink"
+                   placeholder="https://github.com/username/project">
+
+            <label for="demoLink">Live Demo Link</label>
+            <input type="url" id="demoLink"
+                   placeholder="https://example.com">
+
+            <button type="submit" id="submit-button">Submit Project</button>
+
+            <p id="message"></p>
+
+        </form>
+
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <p>© 2026 HackHub. All Rights Reserved.</p>
+    </footer>
+
+    <script src="createProject.js"></script>
+
+</body>
+</html>
